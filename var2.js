@@ -1,0 +1,10 @@
+let skorPemain = 0;
+const namaPemain = "Keyzra";
+let sudahLulus = false;
+let alamat;
+let sekolah = null;
+console.log(typeof skorPemain);
+console.log(typeof namaPemain);
+console.log(typeof sudahLulus);
+console.log(typeof alamat);
+console.log(typeof sekolah);
